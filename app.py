@@ -1296,7 +1296,7 @@ def render_living_loopy_stage(
         align-items: center;
         gap: 14px;
         width: 100%;
-        height: {height - 6}px;
+        min-height: 175px;
         padding: 14px 16px;
         border-radius: 20px;
         background: linear-gradient(135deg, #ffffff 0%, #fff0f7 58%, #ffe1ef 100%);
@@ -1377,20 +1377,21 @@ def render_living_loopy_stage(
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 8px;
+        gap: 6px;
         flex-wrap: wrap;
-        margin-bottom: 7px;
+        margin-bottom: 6px;
       }}
       .badge {{
         display: inline-flex;
         align-items: center;
-        gap: 6px;
+        gap: 5px;
         background: rgba(236, 72, 153, 0.12);
         color: #be185d;
         border: 1px solid rgba(236, 72, 153, 0.25);
         border-radius: 999px;
-        padding: 4px 11px;
-        font: 700 11.5px 'Plus Jakarta Sans', sans-serif;
+        padding: 3px 9px;
+        font: 700 10.8px 'Plus Jakarta Sans', sans-serif;
+        max-width: 100%;
       }}
       .live-dot {{
         width: 7px;
@@ -1413,11 +1414,11 @@ def render_living_loopy_stage(
       .bubble {{
         background: rgba(255, 255, 255, 0.92);
         border: 1px solid rgba(244, 180, 208, 0.85);
-        border-radius: 13px;
-        padding: 9px 12px;
+        border-radius: 12px;
+        padding: 8px 11px;
         color: #3b192b;
-        font-size: 12.6px;
-        line-height: 1.42;
+        font-size: 12px;
+        line-height: 1.4;
         font-weight: 500;
         box-shadow: 0 4px 14px -8px rgba(88, 28, 58, 0.14);
         margin-bottom: 8px;
@@ -1481,10 +1482,10 @@ def render_living_loopy_stage(
           <div class="bubble" id="bubbleText"></div>
           <div class="actions">
             <button class="act-btn" data-act="wave">👋 Sapa</button>
-            <button class="act-btn" data-act="boba">🧋 Kasih Boba</button>
+            <button class="act-btn" data-act="boba">🧋 Boba</button>
             <button class="act-btn" data-act="cheer">✨ Semangat</button>
             <button class="act-btn" data-act="surprise">😲 Kagetin</button>
-            <button class="act-btn" data-act="reset">🔄 Mode Model</button>
+            <button class="act-btn" data-act="reset">🔄 Reset</button>
           </div>
         </div>
       </div>
@@ -1872,7 +1873,7 @@ if page == "Overview":
         mood=side_mood,
         badge=side_badge,
         message=side_msg + " Coba gerakkan kursor, klik, atau elus Loopy langsung di sini!",
-        height=218,
+        height=248,
         stage_id="loopy_overview",
     )
 
@@ -2066,7 +2067,7 @@ elif page == "Prediksi":
             mood=live_mood,
             badge=live_badge,
             message=live_msg,
-            height=242,
+            height=288,
             stage_id="loopy_prediksi",
         )
 
@@ -2196,7 +2197,7 @@ else:
         mood="thinking",
         badge="Professor Loopy · Mode Analisis 🤓",
         message="Loopy sudah pakai kacamata khusus untuk membedah akurasi model! Klik atau elus Loopy, atau cek grafik aktual vs prediksi dan koefisien di bawah ya~ 🌸",
-        height=218,
+        height=248,
         stage_id="loopy_model",
     )
 
